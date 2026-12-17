@@ -9,6 +9,11 @@ Halaman website sederhana yang dibuat dengan memanfaatkan flexbox.Website ini te
 - flex-wrap
 - align-items
 
+## Media Query yg diterapkan
+
+- small (640px)
+- medium (768px)
+
 ### tampilan website saat ukuran layar Medium
 
 ![flex](flex.png)
