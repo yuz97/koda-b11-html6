@@ -16,11 +16,15 @@ Halaman website sederhana yang dibuat dengan memanfaatkan flexbox.Website ini te
 
 ### tampilan website saat ukuran layar Medium
 
-![flex](flex.png)
+![wide](wide.png)
 
 ### tampilan website ukuran layar Small (mobile)
 
-![screen](screen.jpg)
+![small](small.png)
+
+### tampilan website saat hamburger navbar di click
+
+![small](small-nav.png)
 
 ### Web inspirasi
 
