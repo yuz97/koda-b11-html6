@@ -9,24 +9,6 @@ body {
   margin: 0;
   font-family: "poppins";
 }
-.navbar-menu {
-  display: block;
-}
-
-nav a.icon {
-  display: block;
-  position: absolute;
-  top: 10px;
-  right: 50px;
-}
-
-nav .navbar-menu a {
-  color: white;
-  padding: 14px 16px;
-  font-size: 15px;
-  display: block;
-  text-decoration: none;
-}
 
 nav > div > a:hover {
   color: aquamarine;
@@ -140,18 +122,6 @@ footer {
 }
 
 @media (width <= 640px) {
-  nav {
-    padding: 50px 10px;
-    background-color: black;
-    margin: 0px;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  nav .navbar-menu {
-    display: none;
-  }
-
   nav > div > a {
     display: block;
     text-decoration: none;
@@ -310,19 +280,6 @@ footer {
 }
 
 @media (width >= 768px) {
-  nav {
-    padding: 60px 10px;
-    background-color: black;
-    margin: 0px;
-    width: 100%;
-    position: relative;
-    box-sizing: border-box;
-  }
-
-  nav .navbar-menu {
-    display: block;
-  }
-
   nav > div > a {
     text-decoration: none;
     color: white;
