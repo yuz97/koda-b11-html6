@@ -20,6 +20,14 @@ nav a.icon {
   right: 50px;
 }
 
+nav {
+  padding: 50px 10px;
+  background-color: black;
+  margin: 0px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
 nav .navbar-menu a {
   color: white;
   padding: 14px 16px;
